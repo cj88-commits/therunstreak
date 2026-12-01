@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-01",
+    "slug": "2026-12-01-treadmill-running",
+    "distance_km": 4.26,
+    "garmin_id": "25255923898",
+    "title": "Treadmill Running"
+  },
+  {
     "date": "2026-11-30",
     "slug": "2026-11-30-treadmill-running",
     "distance_km": 2.0,
