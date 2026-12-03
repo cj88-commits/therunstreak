@@ -7,7 +7,7 @@ date: '2026-07-29'
 distance_km: 3.56
 duration_seconds: 1504
 garmin_id: '23780583898'
-has_route: false
+has_route: true
 pace_per_km: '7:02'
 tags: []
 title: Gotland Running
