@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "slug": "2026-12-06-waltham-forest-running",
+    "distance_km": 1.07,
+    "garmin_id": "25313460806",
+    "title": "Waltham Forest Running"
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "2026-12-06-haringey-running",
+    "distance_km": 1.7,
+    "garmin_id": "25313461157",
+    "title": "Haringey Running"
+  },
+  {
     "date": "2026-12-05",
     "slug": "2026-12-05-waltham-forest-running",
     "distance_km": 1.67,
