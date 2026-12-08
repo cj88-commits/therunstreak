@@ -7,7 +7,7 @@ date: '2026-12-04'
 distance_km: 2.71
 duration_seconds: 1106
 garmin_id: '25289298702'
-has_route: true
+has_route: false
 pace_per_km: '6:48'
 tags: []
 title: Tower Hamlets Running
