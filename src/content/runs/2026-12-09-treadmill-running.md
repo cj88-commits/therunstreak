@@ -1,16 +1,16 @@
 ---
-title: "Treadmill Running"
-date: "2026-12-09"
-garmin_id: "25343715214"
-distance_km: 2.0
-duration_seconds: 914
-pace_per_km: "7:37"
+auto_generated: true
 avg_hr: 103
 city: null
 country: null
+date: '2026-12-09'
+distance_km: 2.0
+duration_seconds: 914
+garmin_id: '25343715214'
 has_route: false
-auto_generated: true
+pace_per_km: '7:37'
 tags: []
+title: Treadmill Running
 ---
 
 ## Notes
