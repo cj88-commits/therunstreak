@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-12",
+    "slug": "2026-12-12-waltham-forest-running",
+    "distance_km": 2.01,
+    "garmin_id": "25370339695",
+    "title": "Waltham Forest Running"
+  },
+  {
     "date": "2026-12-11",
     "slug": "2026-12-11-treadmill-running",
     "distance_km": 2.06,
