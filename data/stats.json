@@ -1,6 +1,6 @@
 {
-  "total_runs": 948,
-  "total_km": 3542.7,
+  "total_runs": 949,
+  "total_km": 3544.7,
   "longest_run_km": 24.01,
   "avg_pace": "6:28",
   "pb_5k": "23:49",
@@ -43,12 +43,12 @@
     "Wycombe",
     "Zurich"
   ],
-  "current_streak": 918,
-  "longest_streak": 918,
+  "current_streak": 919,
+  "longest_streak": 919,
   "distance_distribution": [
     {
       "label": "1-3 km",
-      "count": 503
+      "count": 504
     },
     {
       "label": "3-5 km",
@@ -76,7 +76,7 @@
     }
   ],
   "surface_split": {
-    "treadmill": 171,
+    "treadmill": 172,
     "outdoor": 777
   },
   "last_updated": "2026-12-14"
