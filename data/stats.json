@@ -1,6 +1,6 @@
 {
-  "total_runs": 955,
-  "total_km": 3565.3,
+  "total_runs": 956,
+  "total_km": 3567.3,
   "longest_run_km": 24.01,
   "avg_pace": "6:28",
   "pb_5k": "23:49",
@@ -30,6 +30,7 @@
     "Haringey",
     "Järfälla",
     "Mafra",
+    "Mambugan",
     "Portimão",
     "Redbridge",
     "Santa Cruz",
@@ -44,12 +45,12 @@
     "Wycombe",
     "Zurich"
   ],
-  "current_streak": 925,
-  "longest_streak": 925,
+  "current_streak": 926,
+  "longest_streak": 926,
   "distance_distribution": [
     {
       "label": "1-3 km",
-      "count": 506
+      "count": 507
     },
     {
       "label": "3-5 km",
@@ -78,7 +79,7 @@
   ],
   "surface_split": {
     "treadmill": 174,
-    "outdoor": 781
+    "outdoor": 782
   },
   "last_updated": "2026-12-21"
 }
