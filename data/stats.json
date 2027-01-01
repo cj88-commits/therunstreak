@@ -1,6 +1,6 @@
 {
-  "total_runs": 966,
-  "total_km": 3596.7,
+  "total_runs": 967,
+  "total_km": 3598.7,
   "longest_run_km": 24.01,
   "avg_pace": "6:28",
   "pb_5k": "23:49",
@@ -46,12 +46,12 @@
     "Yapak",
     "Zurich"
   ],
-  "current_streak": 936,
-  "longest_streak": 936,
+  "current_streak": 937,
+  "longest_streak": 937,
   "distance_distribution": [
     {
       "label": "1-3 km",
-      "count": 514
+      "count": 515
     },
     {
       "label": "3-5 km",
@@ -79,7 +79,7 @@
     }
   ],
   "surface_split": {
-    "treadmill": 179,
+    "treadmill": 180,
     "outdoor": 787
   },
   "last_updated": "2027-01-01"
