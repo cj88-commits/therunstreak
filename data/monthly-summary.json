@@ -3,10 +3,10 @@
     "year": 2027,
     "month": 1,
     "month_label": "January 2027",
-    "runs": 1,
-    "distance_km": 2.0,
-    "duration_seconds": 812,
-    "duration_formatted": "13m"
+    "runs": 2,
+    "distance_km": 8.0,
+    "duration_seconds": 3085,
+    "duration_formatted": "51m"
   },
   {
     "year": 2026,
